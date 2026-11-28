@@ -18,3 +18,7 @@ git clone https://github.com/manipvlator/android_packages_apps_LunarisDolby.git 
 
 # KProfiles
 git clone https://github.com/manipvlator/android_packages_apps_Kprofiles.git packages/apps/KProfiles
+
+# Extras
+rm -rf vendor/extras
+git clone https://github.com/xxbackspace/vendor_extras.git vendor/extras
