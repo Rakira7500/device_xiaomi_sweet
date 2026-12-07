@@ -5,8 +5,9 @@
   },
   {
     "remote": "gitlab",
-    "repository": "NoPrincessHere/proprietary_vendor_oneplus_dolby",
-    "target_path": "vendor/oneplus/dolby"
+    "repository": "pixelos-aosp/android_hardware_dolby",
+    "target_path": "hardware/dolby",
+    "branch": "seventeen-qpr2-hidl"
   },
   {
     "remote": "gitlab",
