@@ -10,9 +10,6 @@ $(call inherit-product, device/xiaomi/sm6150-common/sm6150.mk)
 # Inherit from dolby
 $(call inherit-product-if-exists, vendor/sony/dolby/sonydolby.mk)
 
-# Inherit from ViperFX
-$(call inherit-product, packages/apps/ViPER4AndroidFX/config.mk)
-
 # API level, the device has been commercially launched on
 PRODUCT_SHIPPING_API_LEVEL := 30
 
