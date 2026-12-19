@@ -10,7 +10,7 @@ git clone https://gitlab.com/NoPrincessHere/proprietary_vendor_miuicamera-sweet.
 git clone https://github.com/MasMasBertelur/los_kernel_xiaomi_sm6150.git kernel/xiaomi/sm6150
 
 # Hardware Xiaomi
-git clone https://github.com/LineageOS/android_hardware_xiaomi.git hardware/xiaomi
+git clone https://github.com/PixelOS-AOSP/android_hardware_xiaomi.git -b sixteen-qpr2 hardware/xiaomi
 
 # Sony Dolby
 git clone https://github.com/sweet-stuffs/proprietary_vendor_sony_dolby.git vendor/sony/dolby
